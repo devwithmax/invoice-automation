@@ -1,4 +1,4 @@
-# Invoice Automation
+﻿# Invoice Automation
 
 > **AI-powered invoice processor for small European businesses — extract data automatically and export to Excel.**
 
